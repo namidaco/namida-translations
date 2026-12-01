@@ -1227,6 +1227,7 @@
   "history": "History",
   "historyImportHtmlUnreadable": "Couldn't read the HTML takeout entries, export the history as JSON instead",
   "historyImportMissingEntriesNote": "These entries couldn't be found inside library, if you believe they exist, please consider adding them manually",
+  "historyImportUnreadable": "Couldn't read any listens, the file format might not be supported",
   "historyListensReplaceWarning": "{listensCount, plural, one{{listensCount} listen for {oldTrackInfo} will be replaced with {newTrackInfo}, confirm?} other{{listensCount} listens for {oldTrackInfo} will be replaced with {newTrackInfo}, confirm?}}",
   "home": "Home",
   "homeScreenWidget": "Home Screen Widget",
