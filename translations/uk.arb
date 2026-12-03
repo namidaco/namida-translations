@@ -437,6 +437,14 @@
       }
     }
   },
+  "@membershipSince": {
+    "description": "Date the membership started, shown under the membership",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "@membershipYouNeedMembershipOfToAddMultipleAccounts": {
     "placeholders": {
       "name1": {
@@ -813,6 +821,7 @@
   "automaticBackupSubtitle": "Автоматично застосовує останній файл резервної копії, знайдений у місці їх зберігання",
   "availableDevices": "Доступні пристрої",
   "average": "Середнє",
+  "back": "Назад",
   "backgroundEffect": "Фоновий ефект",
   "backupAndRestore": "Резервне копіювання та відновлення",
   "backupAndRestoreSubtitle": "Резервне копіювання бази даних та налаштувань",
@@ -994,6 +1003,7 @@
   "disableSearchCleanup": "Вимкнути очистку пошуку",
   "discNumber": "Номер диска",
   "discNumberTotal": "Усього дисків",
+  "discSubtitle": "Підзаголовок диска",
   "discard": "Відхилити",
   "discardChanges": "Відхилити зміни?",
   "disconnect": "Відключити",
@@ -1177,6 +1187,7 @@
   "forceUseGlobalConfig": "Використовувати глобальні налаштування",
   "forcedOffBy": "Параметри, позначені сірим, вимкнено налаштуванням {mode}",
   "format": "Формат",
+  "forward": "Вперед",
   "frequency": "Частота",
   "fromClipboard": "З буфера обміну",
   "fullscreen": "На весь екран",
@@ -1217,6 +1228,7 @@
   "history": "Історія",
   "historyImportHtmlUnreadable": "Не вдалося прочитати записи у файлі HTML, експортуйте історію у форматі JSON",
   "historyImportMissingEntriesNote": "Не вдалося знайти такі записи в бібліотеці. Якщо Ви вважаєте, що вони існують, будь ласка, додайте їх вручну",
+  "historyImportUnreadable": "Не вдалося прочитати кількість прослуховувань; можливо, формат файлу не підтримується",
   "historyListensReplaceWarning": "{listensCount, plural, one{{listensCount} прослуховування {oldTrackInfo}} few{{listensCount} прослуховування {oldTrackInfo}} other{{listensCount} прослуховувань {oldTrackInfo}}} буде змінено на {newTrackInfo}. Продовжити?",
   "home": "Головна",
   "homeScreenWidget": "Віджет на головному екрані",
@@ -1369,6 +1381,7 @@
   "membershipManage": "Керувати своєю участю",
   "membershipNoSubscriptionsFoundForUser": "Для цього користувача не знайдено підписок",
   "membershipSignInToPatreonAccount": "Увійдіть у свій обліковий запис Patreon",
+  "membershipSince": "З {date}",
   "membershipUnknown": "Невідома участь",
   "membershipYouNeedMembershipOfToAddMultipleAccounts": "Щоб додати кілька облікових записів, Вам потрібно бути учасником {name1} або {name2}",
   "merge": "Об’єднати",
@@ -1664,6 +1677,7 @@
   "presets": "Шаблони",
   "preventDuplicatedTracks": "Запобігати дублюванню треків",
   "preventDuplicatedTracksSubtitle": "Пропускає копії, що мають однакову назву, виконавця і тривалість",
+  "preventDuplicatesInPlaylists": "Запобігати дублюванню у плейлистах",
   "preview": "Передперегляд",
   "previous": "Попередній",
   "previousButtonReplays": "Перезавантажувати трек при виборі попереднього треку",
@@ -1915,6 +1929,7 @@
   "subscriptions": "Підписки",
   "subtitles": "Субтитри",
   "succeeded": "Успішно",
+  "successive": "Послідовний",
   "suggestionSubtitle": "Маєте пропозицію чи зіткнулися з проблемою? Відкрийте задачу на {site}",
   "sum": "Сума",
   "support": "Підтримати",
