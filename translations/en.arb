@@ -443,6 +443,14 @@
       }
     }
   },
+  "@membershipSince": {
+    "description": "Date the membership started, shown under the membership",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "@membershipYouNeedMembershipOfToAddMultipleAccounts": {
     "placeholders": {
       "name1": {
@@ -1381,6 +1389,7 @@
   "membershipManage": "Manage your membership",
   "membershipNoSubscriptionsFoundForUser": "No subscriptions found for this user",
   "membershipSignInToPatreonAccount": "Sign in to your patreon account",
+  "membershipSince": "Since {date}",
   "membershipUnknown": "Unknown Membership",
   "membershipYouNeedMembershipOfToAddMultipleAccounts": "You need membership of {name1} or {name2} to add multiple accounts",
   "merge": "Merge",
