@@ -1,3 +1,12 @@
 {
-  "about": "אודות"
+  "about": "אודות",
+  "active": "אקטיבי",
+  "add": "להוסיף",
+  "addAccount": "להוסיף חשבון",
+  "addAll": "להוסיף הכל",
+  "addAllAndRemoveOldOnes": "להוסיף הכל ולמחוק ישנים",
+  "addAsANewPlaylist": "להוסיף כ-פלייליסט חדש",
+  "addAudioToLocalLibrary": "להוסיף אודיו לספרייה הלוקלית",
+  "addFolder": "להוסיף תיקייה",
+  "addLanguage": "להוסיף שפה"
 }
