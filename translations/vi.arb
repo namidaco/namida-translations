@@ -443,6 +443,14 @@
       }
     }
   },
+  "@membershipSince": {
+    "description": "Date the membership started, shown under the membership",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "@membershipYouNeedMembershipOfToAddMultipleAccounts": {
     "placeholders": {
       "name1": {
@@ -819,6 +827,7 @@
   "automaticBackupSubtitle": "Tự động áp dụng tệp sao lưu gần đây nhất được tìm thấy bên trong vị trí sao lưu",
   "availableDevices": "Các thiết bị khả dụng",
   "average": "Trung bình",
+  "back": "Quay lại",
   "backgroundEffect": "Hiệu ứng nền",
   "backupAndRestore": "Sao lưu & Khôi phục",
   "backupAndRestoreSubtitle": "Sao lưu cơ sở dữ liệu và cài đặt",
@@ -1000,6 +1009,7 @@
   "disableSearchCleanup": "Tắt xóa lịch sử tìm kiếm",
   "discNumber": "Đĩa số",
   "discNumberTotal": "Tổng số đĩa",
+  "discSubtitle": "Phụ đề đĩa",
   "discard": "Hủy",
   "discardChanges": "Hủy các thay đổi?",
   "disconnect": "Ngắt kết nối",
@@ -1185,6 +1195,7 @@
   "forceUseGlobalConfig": "Buộc sử dụng cấu hình chung",
   "forcedOffBy": "Các tùy chọn bị làm mờ đã bị tắt bởi {mode}",
   "format": "Định dạng",
+  "forward": "Tiếp theo",
   "frequency": "Tần số",
   "fromClipboard": "Từ bộ nhớ tạm",
   "fullscreen": "Toàn màn hình",
@@ -1225,6 +1236,7 @@
   "history": "Lịch sử",
   "historyImportHtmlUnreadable": "Không thể đọc các mục trong bản xuất HTML. Hãy xuất lịch sử dưới dạng JSON",
   "historyImportMissingEntriesNote": "Những mục này không thể tìm thấy trong thư viện, nếu bạn cho rằng chúng tồn tại, vui lòng cân nhắc việc thêm chúng theo cách thủ công",
+  "historyImportUnreadable": "Không đọc được lượt nghe nào, có thể định dạng tệp không được hỗ trợ",
   "historyListensReplaceWarning": "{listensCount, plural, one{{listensCount} lượt nghe của {oldTrackInfo} sẽ được thay bằng {newTrackInfo}, xác nhận?} other{{listensCount} lượt nghe của {oldTrackInfo} sẽ được thay bằng {newTrackInfo}, xác nhận?}}",
   "home": "Trang chính",
   "homeScreenWidget": "Tiện ích màn hình chính",
@@ -1377,6 +1389,7 @@
   "membershipManage": "Quản lý tư cách thành viên",
   "membershipNoSubscriptionsFoundForUser": "Không tìm thấy đăng ký của người dùng này",
   "membershipSignInToPatreonAccount": "Đăng nhập vào tài khoản Patreon",
+  "membershipSince": "Thành viên từ {date}",
   "membershipUnknown": "Thành viên không xác định",
   "membershipYouNeedMembershipOfToAddMultipleAccounts": "Bạn cần có tư cách thành viên của {name1} hoặc {name2} để thêm nhiều tài khoản",
   "merge": "Hợp nhất",
@@ -1672,6 +1685,7 @@
   "presets": "Cài đặt trước",
   "preventDuplicatedTracks": "Ngăn chặn các bài hát trùng lặp",
   "preventDuplicatedTracksSubtitle": "Bỏ qua các bản sao có cùng tiêu đề, nghệ sĩ và thời lượng",
+  "preventDuplicatesInPlaylists": "Ngăn trùng lặp trong danh sách phát",
   "preview": "Xem trước",
   "previous": "Trở về",
   "previousButtonReplays": "Nút Trước phát lại",
@@ -1923,6 +1937,7 @@
   "subscriptions": "Các kênh đã đăng ký",
   "subtitles": "Phụ đề",
   "succeeded": "Đã thành công",
+  "successive": "Liên tiếp",
   "suggestionSubtitle": "Gặp vấn đề hay có góp ý? Hãy mở một vấn đề (issue) trên {site}",
   "sum": "Tổng",
   "support": "Hỗ trợ",
