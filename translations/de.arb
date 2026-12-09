@@ -436,6 +436,14 @@
       }
     }
   },
+  "@membershipSince": {
+    "description": "Date the membership started, shown under the membership",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "@membershipYouNeedMembershipOfToAddMultipleAccounts": {
     "placeholders": {
       "name1": {
@@ -809,6 +817,7 @@
   "automaticBackupSubtitle": "Wendet automatisch die neueste Sicherungsdatei an, die im Sicherungsort gefunden wurde",
   "availableDevices": "Verfügbare Geräte",
   "average": "Durchschnittlich",
+  "back": "Zurück",
   "backgroundEffect": "Hintergrundeffekt",
   "backupAndRestore": "Sichern und Wiederherstellen",
   "backupAndRestoreSubtitle": "Datenbank und Einstellungen sichern",
@@ -1360,6 +1369,7 @@
   "membershipManage": "Verwalte deine Mitgliedschaft",
   "membershipNoSubscriptionsFoundForUser": "Keine Abonnements für diesen Nutzer gefunden",
   "membershipSignInToPatreonAccount": "Melde dich bei deinem Patreon-Konto an",
+  "membershipSince": "Seit {date}",
   "membershipUnknown": "Unbekannte Mitgliedschaft",
   "membershipYouNeedMembershipOfToAddMultipleAccounts": "Du benötigst die Mitgliedschaft von {name1} oder {name2} um mehrere Konten hinzuzufügen",
   "merge": "Zusammenführen",
