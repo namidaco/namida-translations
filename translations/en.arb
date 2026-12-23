@@ -14,8 +14,14 @@
       }
     }
   },
+  "@alternating": {
+    "description": "Mini lyrics layout with two lines that take turns being the current one"
+  },
   "@androidMixer": {
     "description": "Android's own audio mixer, which mixes all apps and applies system volume and effects"
+  },
+  "@artworkColor": {
+    "description": "Lyrics effect: sung words get a tint of the artwork's color"
   },
   "@bitPerfect": {
     "description": "Audio reaches the output device exactly as stored in the file, without any processing"
@@ -39,6 +45,9 @@
         "type": "String"
       }
     }
+  },
+  "@blurFarLines": {
+    "description": "Lyrics effect: lines far from the current one are blurred"
   },
   "@clearTrackItemMultiple": {
     "placeholders": {
@@ -225,6 +234,12 @@
         "type": "int"
       }
     }
+  },
+  "@currentAndNext": {
+    "description": "Mini lyrics layout that shows the current and the next lyrics line"
+  },
+  "@currentLine": {
+    "description": "Mini lyrics layout that shows only the current lyrics line"
   },
   "@curve": {
     "description": "Shows the equalizer as a frequency response graph"
@@ -428,6 +443,9 @@
   "@limiter": {
     "description": "Equalizer option that softly caps peaks so boosted audio never clips"
   },
+  "@lineBounce": {
+    "description": "Lyrics effect: a line bounces once when it becomes the current one"
+  },
   "@lostMemoriesSubtitle": {
     "placeholders": {
       "number": {
@@ -561,6 +579,9 @@
   "@qFactor": {
     "description": "Q factor of an equalizer band: how narrow it is, higher is narrower"
   },
+  "@quickLineFill": {
+    "description": "Lyrics effect: a line without word timing is quickly filled with color when it starts"
+  },
   "@repeatForNTimes": {
     "placeholders": {
       "number": {
@@ -586,6 +607,12 @@
       }
     }
   },
+  "@shine": {
+    "description": "Lyrics effect: a light moves across words that are sung for long"
+  },
+  "@shrinkFarLines": {
+    "description": "Lyrics effect: lines get smaller the further they are from the current one"
+  },
   "@signOutFromName": {
     "placeholders": {
       "name": {
@@ -610,11 +637,23 @@
       }
     }
   },
+  "@simpleLine": {
+    "description": "Lyrics view that shows a single lyrics line"
+  },
   "@sliders": {
     "description": "Shows the equalizer as vertical gain sliders"
   },
   "@slope": {
     "description": "Steepness of a low/high pass filter, in dB per octave"
+  },
+  "@slowLineFill": {
+    "description": "Lyrics effect: a line without word timing is filled with color over most of its duration"
+  },
+  "@smoothSeeking": {
+    "description": "Lyrics effect: the lyrics scroll slower and smoother after jumping far in the song"
+  },
+  "@softEdge": {
+    "description": "Lyrics effect: the edge between the sung and the unsung part of a line is soft"
   },
   "@sourcePerScope": {
     "placeholders": {
@@ -711,6 +750,12 @@
   "@volumeKeys": {
     "description": "The device's physical volume buttons"
   },
+  "@waitingDots": {
+    "description": "Lyrics effect: three dots that fill up until the next line, shown when nobody is singing"
+  },
+  "@wordZoom": {
+    "description": "Lyrics effect: the word being sung gets slightly bigger"
+  },
   "@yearInSongs": {
     "placeholders": {
       "count": {
@@ -773,11 +818,13 @@
   "albumTileCustomization": "Album Tile Customization",
   "albums": "Albums",
   "albumsCount": "Albums Count",
+  "alignment": "Alignment",
   "all": "All",
   "allListens": "All Listens",
   "allTime": "All time",
   "allowThroughFirewall": "Allow through firewall",
   "alreadyExists": "Already Exists",
+  "alternating": "Alternating",
   "always": "Always",
   "alwaysAsk": "Always ask",
   "alwaysDim": "Always Dim",
@@ -801,6 +848,7 @@
   "artists": "Artists",
   "artistsMap": "Artists Map",
   "artwork": "Artwork",
+  "artworkColor": "Artwork color",
   "artworkGestures": "Artwork Gestures",
   "artworks": "Artworks",
   "audio": "Audio",
@@ -852,15 +900,19 @@
   "block": "Block",
   "blockedDevices": "Blocked Devices",
   "blur": "Blur",
+  "blurFarLines": "Blur far lines",
   "bokeh": "Bokeh",
   "bookmarks": "Bookmarks",
+  "border": "Border",
   "borderRadiusMultiplier": "Border Radius Multiplier",
   "bugReport": "Bug report",
   "busiestDay": "Busiest Day",
   "cache": "Cache",
   "calculation": "Calculation",
+  "calm": "Calm",
   "cancel": "Cancel",
   "canceled": "Canceled",
+  "center": "Center",
   "changed": "Changed",
   "changelog": "Changelog",
   "changelogSubtitle": "See what's newly added/fixed inside Namida",
@@ -921,6 +973,7 @@
   "copiedArtwork": "Copied Artwork",
   "copiedToClipboard": "Copied to Clipboard",
   "copy": "Copy",
+  "cornerRadius": "Corner radius",
   "corruptedFile": "Couldn't parse file, it might be corrupted",
   "couldNotConnectToName": "Couldn't connect to {name}",
   "couldntOpen": "Couldn't open :(",
@@ -962,6 +1015,8 @@
   "crossfadeTriggerSeconds": "{seconds, plural, one{Trigger Crossfade automatically in the last {seconds} second} other{Trigger Crossfade automatically in the last {seconds} seconds}}",
   "crossfadeTriggerSecondsDisabled": "Do not trigger crossfade automatically",
   "crossfeed": "Crossfeed",
+  "currentAndNext": "Current + next",
+  "currentLine": "Current line",
   "curve": "Curve",
   "custom": "Custom",
   "customizations": "Customizations",
@@ -1064,6 +1119,7 @@
   "edit": "Edit",
   "editArtwork": "Edit Artwork",
   "editTags": "Edit Tags",
+  "effects": "Effects",
   "email": "Email",
   "embed": "Embed",
   "embeddedLyricsArePrioritized": "Embedded lyrics are used instead of lyrics files. Turn off \"{setting}\" or embed these lyrics to use them",
@@ -1122,6 +1178,7 @@
   "exit": "Exit",
   "exitAppSubtitle": "Tap again to exit",
   "expandedMiniplayer": "Expanded Miniplayer",
+  "expandedView": "Expanded view",
   "explicit": "Explicit",
   "explore": "Explore",
   "export": "Export",
@@ -1186,6 +1243,7 @@
   "folderPath": "Folder Path",
   "folders": "Folders",
   "fontScale": "Font Scale",
+  "fontWeight": "Font weight",
   "forYou": "For you",
   "forceMiniplayerFollowTrackColors": "Force miniplayer to follow track colors",
   "forceSquaredAlbumThumbnail": "Force Squared Album Thumbnail",
@@ -1230,6 +1288,7 @@
   "hashtag": "Hashtag",
   "heightOfAlbumTile": "Height of Album Tile",
   "heightOfTrackTile": "Height of Track Tile",
+  "hidePlaybackControls": "Hide playback controls",
   "hideSkipButtonAfter": "Hide skip button after",
   "highMatches": "High matches",
   "highPerformance": "High performance",
@@ -1302,6 +1361,7 @@
   "jump": "Jump",
   "jumpToDay": "Jump to Day",
   "jumpToFirstTrackAfterQueueFinish": "Jump to first track after finishing queue",
+  "karaoke": "Karaoke",
   "keepCachedVersions": "Keep cached versions",
   "keepCurrentOrder": "Keep current order",
   "keepFileDates": "Keep file dates",
@@ -1332,6 +1392,8 @@
   "liked": "Liked",
   "limit": "Limit",
   "limiter": "Limiter",
+  "lineBounce": "Line bounce",
+  "lineSpacing": "Line spacing",
   "link": "Link",
   "listOfFolders": "List of Folders",
   "listeningClock": "Listening Clock",
@@ -1341,6 +1403,7 @@
   "loadingFile": "Loading File",
   "local": "Local",
   "localVideoMatching": "Local Video Matching",
+  "lockMiniLyricsWindow": "Lock window",
   "login": "Login",
   "longPressAction": "Long-Press Action",
   "longPressTheLyricsToEnterFullscreen": "Long press the lyrics to enter fullscreen",
@@ -1467,6 +1530,7 @@
   "noMoodsAvailable": "No moods available",
   "noNetworkAvailableToFetchData": "No network available to fetch data",
   "noResults": "No Results",
+  "noSyncedLyrics": "No synced lyrics",
   "noTracksFound": "No tracks were found",
   "noTracksFoundBetweenDates": "This time range doesn't have any tracks.",
   "noTracksFoundInDirectory": "No tracks found in this directory",
@@ -1474,6 +1538,7 @@
   "nonActive": "Non-Active",
   "nonFavourites": "Non-Favourites",
   "none": "None",
+  "normalView": "Normal view",
   "normalizeAudio": "Normalize audio",
   "normalizeAudioSubtitle": "Normalizes volume by reading the replay gain tag or the info provided by youtube",
   "notAvailableForYourDevice": "Not Available for your Device",
@@ -1503,6 +1568,7 @@
   "onSwiping": "On Swiping",
   "onVolumeZero": "On Volume 0",
   "ongoing": "Ongoing",
+  "opacity": "Opacity",
   "open": "Open",
   "openApp": "Open App",
   "openInFileExplorer": "Open in File Explorer",
@@ -1702,6 +1768,7 @@
   "question": "Question",
   "queue": "Queue",
   "queues": "Queues",
+  "quickLineFill": "Quick line fill",
   "rain": "Rain",
   "ramadan": "Ramadan",
   "random": "Random",
@@ -1803,6 +1870,7 @@
   "savedIn": "Saved in",
   "saving": "Saving",
   "scaleMultiplier": "Scale Multiplier",
+  "scrolling": "Scrolling",
   "search": "Search",
   "searchYoutube": "Search YouTube",
   "seasonalEffectsSubtitle": "Auto follows the season",
@@ -1842,8 +1910,10 @@
   "setYoutubeLink": "Set YouTube Link",
   "settings": "Settings",
   "setupFirstStartup": "Setup first startup",
+  "shadow": "Shadow",
   "share": "Share",
   "shareLogs": "Share Logs",
+  "shine": "Shine",
   "shortcuts": "Shortcuts",
   "shouldDuck": "Should duck",
   "shouldDuckNote": "Indicates that the volume should be lowered. ex: notification",
@@ -1861,6 +1931,7 @@
   "showSkipButton": "Show Skip Button",
   "showVideoEndcards": "Show video endcards",
   "showWebm": "Show webm",
+  "shrinkFarLines": "Shrink far lines",
   "shuffle": "Shuffle",
   "shuffleAll": "Shuffle All",
   "shuffleNext": "Shuffle Next",
@@ -1880,6 +1951,7 @@
   "similarDiscoverDateSubtitle": "Generate tracks that were discovered around the same time as {currentTrack}",
   "similarTimeRange": "Similar Time Range",
   "similarTimeRangeSubtitle": "Generate tracks you listened to around the same time as {currentTrack}",
+  "simpleLine": "Simple line",
   "simpleLyricsLine": "Simple Lyrics Line",
   "simpleLyricsLineSubtitle": "Display current lyrics line under the artwork",
   "single": "Single",
@@ -1897,12 +1969,15 @@
   "sleepTimer": "Sleep timer",
   "sliders": "Sliders",
   "slope": "Slope",
+  "slowLineFill": "Slow line fill",
   "smart": "Smart",
   "smartPlaylist": "Smart Playlist",
   "smartPlaylists": "Smart Playlists",
   "smartSearch": "Smart Search",
+  "smoothSeeking": "Smooth seeking",
   "socials": "Socials",
   "socialsSubtitle": "Join us on our platforms for Updates, Tips, Discussion & Ideas",
+  "softEdge": "Soft edge",
   "someWebServersRequireAuthentication": "Some web servers require authentication. Please update credentials to maintain access to your library.",
   "sortBy": "Sort by",
   "soundControl": "Sound Control",
@@ -2080,6 +2155,7 @@
   "visualizer": "Visualizer",
   "volume": "Volume",
   "volumeKeys": "Volume keys",
+  "waitingDots": "Waiting dots",
   "waitingForTheOtherDeviceToAccept": "Waiting for the other device to accept",
   "wallpaper": "Wallpaper",
   "warning": "Warning",
@@ -2093,6 +2169,7 @@
   "wiredDevice": "Wired Device",
   "wirelessDevice": "Wireless Device",
   "wordByWord": "Word by word",
+  "wordZoom": "Word zoom",
   "year": "Year",
   "yearInSongs": "{count, plural, one{Year in {count} Song} other{Year in {count} Songs}}",
   "years": "Years",
