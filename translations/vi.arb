@@ -14,8 +14,14 @@
       }
     }
   },
+  "@alternating": {
+    "description": "Mini lyrics layout with two lines that take turns being the current one"
+  },
   "@androidMixer": {
     "description": "Android's own audio mixer, which mixes all apps and applies system volume and effects"
+  },
+  "@artworkColor": {
+    "description": "Lyrics effect: sung words get a tint of the artwork's color"
   },
   "@bitPerfect": {
     "description": "Audio reaches the output device exactly as stored in the file, without any processing"
@@ -39,6 +45,9 @@
         "type": "String"
       }
     }
+  },
+  "@blurFarLines": {
+    "description": "Lyrics effect: lines far from the current one are blurred"
   },
   "@clearTrackItemMultiple": {
     "placeholders": {
@@ -225,6 +234,12 @@
         "type": "int"
       }
     }
+  },
+  "@currentAndNext": {
+    "description": "Mini lyrics layout that shows the current and the next lyrics line"
+  },
+  "@currentLine": {
+    "description": "Mini lyrics layout that shows only the current lyrics line"
   },
   "@curve": {
     "description": "Shows the equalizer as a frequency response graph"
@@ -428,6 +443,9 @@
   "@limiter": {
     "description": "Equalizer option that softly caps peaks so boosted audio never clips"
   },
+  "@lineBounce": {
+    "description": "Lyrics effect: a line bounces once when it becomes the current one"
+  },
   "@lostMemoriesSubtitle": {
     "placeholders": {
       "number": {
@@ -561,6 +579,9 @@
   "@qFactor": {
     "description": "Q factor of an equalizer band: how narrow it is, higher is narrower"
   },
+  "@quickLineFill": {
+    "description": "Lyrics effect: a line without word timing is quickly filled with color when it starts"
+  },
   "@repeatForNTimes": {
     "placeholders": {
       "number": {
@@ -586,6 +607,12 @@
       }
     }
   },
+  "@shine": {
+    "description": "Lyrics effect: a light moves across words that are sung for long"
+  },
+  "@shrinkFarLines": {
+    "description": "Lyrics effect: lines get smaller the further they are from the current one"
+  },
   "@signOutFromName": {
     "placeholders": {
       "name": {
@@ -610,11 +637,23 @@
       }
     }
   },
+  "@simpleLine": {
+    "description": "Lyrics view that shows a single lyrics line"
+  },
   "@sliders": {
     "description": "Shows the equalizer as vertical gain sliders"
   },
   "@slope": {
     "description": "Steepness of a low/high pass filter, in dB per octave"
+  },
+  "@slowLineFill": {
+    "description": "Lyrics effect: a line without word timing is filled with color over most of its duration"
+  },
+  "@smoothSeeking": {
+    "description": "Lyrics effect: the lyrics scroll slower and smoother after jumping far in the song"
+  },
+  "@softEdge": {
+    "description": "Lyrics effect: the edge between the sung and the unsung part of a line is soft"
   },
   "@sourcePerScope": {
     "placeholders": {
@@ -711,6 +750,12 @@
   "@volumeKeys": {
     "description": "The device's physical volume buttons"
   },
+  "@waitingDots": {
+    "description": "Lyrics effect: three dots that fill up until the next line, shown when nobody is singing"
+  },
+  "@wordZoom": {
+    "description": "Lyrics effect: the word being sung gets slightly bigger"
+  },
   "@yearInSongs": {
     "placeholders": {
       "count": {
@@ -773,11 +818,13 @@
   "albumTileCustomization": "Tùy chỉnh ô Album",
   "albums": "Album",
   "albumsCount": "Số lượng Album",
+  "alignment": "Căn chỉnh",
   "all": "Tất cả",
   "allListens": "Tất cả lượt nghe",
   "allTime": "Mọi lúc",
   "allowThroughFirewall": "Cho phép qua tường lửa",
   "alreadyExists": "Đã tồn tại",
+  "alternating": "Luân phiên",
   "always": "Luôn luôn",
   "alwaysAsk": "Luôn hỏi",
   "alwaysDim": "Luôn làm tối",
@@ -801,6 +848,7 @@
   "artists": "Nghệ sĩ",
   "artistsMap": "Bản đồ nghệ sĩ",
   "artwork": "Bìa",
+  "artworkColor": "Màu ảnh bìa",
   "artworkGestures": "Cử chỉ trên ảnh bìa",
   "artworks": "Bìa",
   "audio": "Âm thanh",
@@ -852,15 +900,19 @@
   "block": "Chặn",
   "blockedDevices": "Thiết bị đã bị chặn",
   "blur": "Làm mờ",
+  "blurFarLines": "Làm mờ các dòng ở xa",
   "bokeh": "Bokeh",
   "bookmarks": "Dấu trang",
+  "border": "Viền",
   "borderRadiusMultiplier": "Hệ số nhân bán kính đường viền",
   "bugReport": "Báo cáo lỗi",
   "busiestDay": "Ngày bận rộn nhất",
   "cache": "Bộ nhớ đệm",
   "calculation": "Tính toán",
+  "calm": "Nhẹ nhàng",
   "cancel": "Hủy bỏ",
   "canceled": "Đã hủy",
+  "center": "Căn giữa",
   "changed": "Đã thay đổi",
   "changelog": "Có gì mới",
   "changelogSubtitle": "Xem những gì đã được thêm và sửa lại trong Namida",
@@ -921,6 +973,7 @@
   "copiedArtwork": "Đã sao chép bìa",
   "copiedToClipboard": "Đã sao chép vào bộ nhớ tạm",
   "copy": "Sao chép",
+  "cornerRadius": "Độ bo góc",
   "corruptedFile": "Không thể đọc được tệp, có thể tệp đã bị hỏng",
   "couldNotConnectToName": "Không thể kết nối tới {name}",
   "couldntOpen": "Không thể mở (╥﹏╥)",
@@ -962,6 +1015,8 @@
   "crossfadeTriggerSeconds": "{seconds, plural, one{Tự động bật chuyển bài mượt mà trong {seconds} giây cuối} other{Tự động bật chuyển bài mượt mà trong {seconds} giây cuối}}",
   "crossfadeTriggerSecondsDisabled": "Không tự động bật Chuyển tiếp mượt",
   "crossfeed": "Trộn âm kênh",
+  "currentAndNext": "Hiện tại + tiếp theo",
+  "currentLine": "Dòng hiện tại",
   "curve": "Đường cong tần số",
   "custom": "Tùy chỉnh",
   "customizations": "Tùy chỉnh",
@@ -1064,6 +1119,7 @@
   "edit": "Chỉnh sửa",
   "editArtwork": "Chỉnh sửa ảnh bìa",
   "editTags": "Chỉnh sửa thẻ",
+  "effects": "Hiệu ứng",
   "email": "Email",
   "embed": "Nhúng",
   "embeddedLyricsArePrioritized": "Lời bài hát được nhúng sẽ được ưu tiên thay cho tệp lời bài hát. Hãy tắt \"{setting}\" hoặc nhúng lời bài hát này để sử dụng",
@@ -1122,6 +1178,7 @@
   "exit": "Thoát ra",
   "exitAppSubtitle": "Chạm một lần nữa để thoát",
   "expandedMiniplayer": "Trình phát thu nhỏ mở rộng",
+  "expandedView": "Chế độ xem mở rộng",
   "explicit": "Nội dung nhạy cảm",
   "explore": "Khám phá",
   "export": "Xuất",
@@ -1186,6 +1243,7 @@
   "folderPath": "Đường dẫn cho thư mục",
   "folders": "Thư mục",
   "fontScale": "Kích cỡ phông chữ",
+  "fontWeight": "Độ đậm của phông chữ",
   "forYou": "Dành cho bạn",
   "forceMiniplayerFollowTrackColors": "Buộc trình phát thu nhỏ tuân theo màu sắc của bản nhạc",
   "forceSquaredAlbumThumbnail": "Buộc hình thu nhỏ của Album phải là hình vuông",
@@ -1194,6 +1252,7 @@
   "forceStopColorPaletteGeneration": "Buộc ngừng trích xuất bảng màu ? bạn vẫn có thể tiếp tục nó sau",
   "forceUseGlobalConfig": "Buộc sử dụng cấu hình chung",
   "forcedOffBy": "Các tùy chọn bị làm mờ đã bị tắt bởi {mode}",
+  "forgottenAlbums": "Album bị lãng quên",
   "format": "Định dạng",
   "forward": "Tiếp theo",
   "frequency": "Tần số",
@@ -1229,6 +1288,7 @@
   "hashtag": "Thẻ hashtag",
   "heightOfAlbumTile": "Chiều cao của ô Album",
   "heightOfTrackTile": "Chiều cao của ô Bài hát",
+  "hidePlaybackControls": "Ẩn điều khiển phát",
   "hideSkipButtonAfter": "Ẩn nút bỏ qua sau",
   "highMatches": "Trùng khớp cao",
   "highPerformance": "Hiệu suất cao",
@@ -1301,6 +1361,7 @@
   "jump": "Nhảy",
   "jumpToDay": "Nhảy tới ngày",
   "jumpToFirstTrackAfterQueueFinish": "Nhảy sang bài hát đầu tiên sau khi kết thúc hàng đợi",
+  "karaoke": "Karaoke",
   "keepCachedVersions": "Giữ lại các phiên bản đã lưu trong bộ nhớ đệm",
   "keepCurrentOrder": "Giữ thứ tự hiện tại",
   "keepFileDates": "Giữ nguyên ngày của tệp",
@@ -1331,6 +1392,8 @@
   "liked": "Đã thích",
   "limit": "Giới hạn",
   "limiter": "Bộ giới hạn âm thanh",
+  "lineBounce": "Dòng nảy",
+  "lineSpacing": "Khoảng cách dòng",
   "link": "Liên kết",
   "listOfFolders": "Danh sách các thư mục",
   "listeningClock": "Đồng hồ thời gian nghe nhạc",
@@ -1340,6 +1403,7 @@
   "loadingFile": "Đang tải tập tin",
   "local": "Cục bộ",
   "localVideoMatching": "Video cục bộ trùng khớp",
+  "lockMiniLyricsWindow": "Khóa cửa sổ",
   "login": "Đăng nhập",
   "longPressAction": "Nhấn giữ",
   "longPressTheLyricsToEnterFullscreen": "Ấn giữ lời bài hát để vào chế độ toàn màn hình",
@@ -1466,6 +1530,7 @@
   "noMoodsAvailable": "Không có tâm trạng nào có sẵn",
   "noNetworkAvailableToFetchData": "Không có mạng để tìm nạp dữ liệu",
   "noResults": "Không có kết quả",
+  "noSyncedLyrics": "Không có lời đồng bộ",
   "noTracksFound": "Không có bài hát nào được tìm thấy",
   "noTracksFoundBetweenDates": "Không có bất kỳ bản nhạc nào trong khoảng thời gian này.",
   "noTracksFoundInDirectory": "Không tìm thấy bài hát nào trong thư mục này",
@@ -1473,6 +1538,7 @@
   "nonActive": "Không hoạt động",
   "nonFavourites": "Không yêu thích",
   "none": "Không có",
+  "normalView": "Chế độ xem thường",
   "normalizeAudio": "Chuẩn hóa âm thanh",
   "normalizeAudioSubtitle": "Chuẩn hóa âm lượng bằng cách đọc thẻ replay gain hoặc thông tin do YouTube cung cấp",
   "notAvailableForYourDevice": "Không khả dụng cho thiết bị của bạn",
@@ -1502,6 +1568,7 @@
   "onSwiping": "Khi vuốt sang một bên",
   "onVolumeZero": "Khi âm lượng còn 0%",
   "ongoing": "Đang diễn ra",
+  "opacity": "Độ mờ đục",
   "open": "Mở",
   "openApp": "Mở ứng dụng",
   "openInFileExplorer": "Mở trong trình quản lý file",
@@ -1701,6 +1768,7 @@
   "question": "Câu hỏi",
   "queue": "Hàng đợi",
   "queues": "Hàng đợi",
+  "quickLineFill": "Tô màu dòng nhanh",
   "rain": "Mưa rơi",
   "ramadan": "Tháng Ramadan",
   "random": "Ngẫu nhiên",
@@ -1721,6 +1789,7 @@
   "recentQueues": "Hàng đợi gần đây",
   "recentSearches": "Tìm kiếm gần đây",
   "recentlyAdded": "Được thêm gần đây",
+  "recentlyAddedAlbums": "Album mới thêm gần đây",
   "reconnect": "Kết nối lại",
   "recordLabel": "Hãng thu âm",
   "rediscoveries": "Những bài lâu rồi chưa nghe",
@@ -1801,6 +1870,7 @@
   "savedIn": "Lưu trong",
   "saving": "Đang lưu",
   "scaleMultiplier": "Nhân tỷ lệ kích thước Bìa nhạc",
+  "scrolling": "Cuộn",
   "search": "Tìm kiếm",
   "searchYoutube": "Tìm kiếm YouTube",
   "seasonalEffectsSubtitle": "Tự động theo mùa",
@@ -1840,8 +1910,10 @@
   "setYoutubeLink": "Đặt liên kết YouTube",
   "settings": "Cài đặt",
   "setupFirstStartup": "Thiết lập lần khởi động đầu tiên",
+  "shadow": "Đổ bóng",
   "share": "Chia sẻ",
   "shareLogs": "Chia sẻ nhật ký",
+  "shine": "Ánh sáng",
   "shortcuts": "Lối tắt",
   "shouldDuck": "Nên giảm âm lượng",
   "shouldDuckNote": "Cho biết âm lượng nên được giảm xuống. Ví dụ: thông báo",
@@ -1859,6 +1931,7 @@
   "showSkipButton": "Hiện nút bỏ qua",
   "showVideoEndcards": "Hiển thị thẻ kết thúc video",
   "showWebm": "Hiển thị webm",
+  "shrinkFarLines": "Thu nhỏ các dòng ở xa",
   "shuffle": "Xáo trộn",
   "shuffleAll": "Xáo trộn tất cả",
   "shuffleNext": "Xáo trộn tiếp theo",
@@ -1878,6 +1951,7 @@
   "similarDiscoverDateSubtitle": "Các bài hát được khám phá cùng thời điểm với {currentTrack}",
   "similarTimeRange": "Cùng thời điểm",
   "similarTimeRangeSubtitle": "Những bản nhạc nghe cùng thời điểm với {currentTrack}",
+  "simpleLine": "Dòng đơn giản",
   "simpleLyricsLine": "Dòng lời nhạc đơn giản",
   "simpleLyricsLineSubtitle": "Hiện lời nhạc hiện tại bên dưới ảnh bìa",
   "single": "Đĩa đơn",
@@ -1895,12 +1969,15 @@
   "sleepTimer": "Hẹn giờ ngủ",
   "sliders": "Thanh trượt",
   "slope": "Độ dốc",
+  "slowLineFill": "Tô màu dòng chậm",
   "smart": "Thông minh",
   "smartPlaylist": "Danh sách phát thông minh",
   "smartPlaylists": "Các danh sách phát thông minh",
   "smartSearch": "Tìm kiếm thông minh",
+  "smoothSeeking": "Cuộn mượt khi tua",
   "socials": "Mạng xã hội",
   "socialsSubtitle": "Tham gia cùng chúng tôi trên các nền tảng để nhận cập nhật, mẹo, thảo luận và ý tưởng",
+  "softEdge": "Cạnh mềm",
   "someWebServersRequireAuthentication": "Một số máy chủ web yêu cầu xác thực. Vui lòng cập nhật các thông tin xác thực của bạn để duy trì quyền tri cập cho thư viện của bạn.",
   "sortBy": "Sắp xếp theo",
   "soundControl": "Điều chỉnh âm thanh",
@@ -2078,6 +2155,7 @@
   "visualizer": "Trình trực quan âm thanh",
   "volume": "Âm lượng",
   "volumeKeys": "Phím âm lượng",
+  "waitingDots": "Dấu chấm chờ",
   "waitingForTheOtherDeviceToAccept": "Đang chờ thiết bị kia chấp nhận",
   "wallpaper": "Hình nền",
   "warning": "Cảnh báo",
@@ -2091,6 +2169,7 @@
   "wiredDevice": "Thiết bị có dây",
   "wirelessDevice": "Thiết bị không dây",
   "wordByWord": "Từng từ một",
+  "wordZoom": "Phóng to từ",
   "year": "Năm",
   "yearInSongs": "{count, plural, one{Năm trong {count} bài hát} other{Năm trong {count} bài hát}}",
   "years": "Năm",
