@@ -39,9 +39,23 @@
   "@bitPerfectSubtitle": {
     "description": "Subtitle of the bit-perfect option"
   },
+  "@bitPerfectTapToAllow": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
   "@bitPerfectUpTo": {
     "placeholders": {
       "format": {
+        "type": "String"
+      }
+    }
+  },
+  "@bitPerfectVolumeWarning": {
+    "placeholders": {
+      "device": {
         "type": "String"
       }
     }
@@ -129,6 +143,14 @@
     }
   },
   "@countLanguages": {
+    "placeholders": {
+      "count": {
+        "format": "decimalPattern",
+        "type": "int"
+      }
+    }
+  },
+  "@countListens": {
     "placeholders": {
       "count": {
         "format": "decimalPattern",
@@ -479,6 +501,9 @@
       }
     }
   },
+  "@memories": {
+    "description": "Name of a home mix with the tracks you played in past years around this same date and hour"
+  },
   "@minimumOneItemSubtitle": {
     "placeholders": {
       "number": {
@@ -824,6 +849,7 @@
   "allTime": "All time",
   "allowThroughFirewall": "Allow through firewall",
   "alreadyExists": "Already Exists",
+  "alsoIn": "Also in",
   "alternating": "Alternating",
   "always": "Always",
   "alwaysAsk": "Always ask",
@@ -892,8 +918,10 @@
   "bitPerfectActiveOn": "{format} on {device}",
   "bitPerfectNoDevice": "Not available on this output, try USB direct access",
   "bitPerfectSubtitle": "Plays the audio untouched",
+  "bitPerfectTapToAllow": "Tap to allow {device}",
   "bitPerfectUnsupportedFormat": "This track can't play untouched on this output",
   "bitPerfectUpTo": "Bit-perfect up to {format}",
+  "bitPerfectVolumeWarning": "Bit-perfect may ignore the volume on {device} and play at full volume. Take off your headphones or turn down your amp before confirming.",
   "bitrate": "Bitrate",
   "bits": "Bits",
   "blacklist": "Blacklist",
@@ -990,6 +1018,7 @@
   "countFolders": "{count, plural, one{{count} Folder} other{{count} Folders}}",
   "countGenres": "{count, plural, one{{count} Genre} other{{count} Genres}}",
   "countLanguages": "{count, plural, one{{count} Language} other{{count} Languages}}",
+  "countListens": "{count, plural, one{{count} Listen} other{{count} Listens}}",
   "countMonths": "{count, plural, one{{count} Month} other{{count} Months}}",
   "countMoods": "{count, plural, one{{count} Mood} other{{count} Moods}}",
   "countPlaylists": "{count, plural, one{{count} Playlist} other{{count} Playlists}}",
@@ -1122,6 +1151,8 @@
   "effects": "Effects",
   "email": "Email",
   "embed": "Embed",
+  "embeddedArtwork": "Embedded artwork",
+  "embeddedLyrics": "Embedded lyrics",
   "embeddedLyricsArePrioritized": "Embedded lyrics are used instead of lyrics files. Turn off \"{setting}\" or embed these lyrics to use them",
   "emptyNonMeaningfulTagFields": "you have fields with empty/non-meaningful values, make sure you really want to edit them",
   "emptyValue": "Empty Value",
@@ -1252,6 +1283,7 @@
   "forceStopColorPaletteGeneration": "Force stop extracting color palettes? you can still continue it later",
   "forceUseGlobalConfig": "Force use Global Config",
   "forcedOffBy": "Greyed out options are turned off by {mode}",
+  "forgotten": "Forgotten",
   "forgottenAlbums": "Forgotten Albums",
   "format": "Format",
   "forward": "Forward",
@@ -1329,6 +1361,7 @@
   "importedNPlaylistsSuccessfully": "{number, plural, one{Imported {numberText} playlist successfully} other{Imported {numberText} playlists successfully}}",
   "inTitle": "In title",
   "includeVideos": "Include Videos",
+  "incompleteAlbums": "Incomplete albums",
   "indexRefreshRequired": "Do a Refresh after changing this",
   "indexer": "Indexer",
   "indexerNote": "Note: Incomplete Number of Artworks refers to the duplicated & not found Artworks",
@@ -1383,6 +1416,7 @@
   "left": "Left",
   "leftAction": "Left Action",
   "legacyAuthentication": "Legacy Authentication",
+  "library": "Library",
   "libraryReach": "Library Reach",
   "libraryTabs": "Library Tabs",
   "libraryTabsReorder": "You can reorder the activated tabs.",
@@ -1396,6 +1430,11 @@
   "lineSpacing": "Line spacing",
   "link": "Link",
   "listOfFolders": "List of Folders",
+  "listenerAllRounder": "All-rounder",
+  "listenerEarlyBird": "Early bird",
+  "listenerExplorer": "Explorer",
+  "listenerLoyal": "Loyal listener",
+  "listenerNightOwl": "Night owl",
   "listeningClock": "Listening Clock",
   "listensCountBoost": "Listens Count Boost",
   "listensPerMonth": "Listens per Month",
@@ -1407,6 +1446,7 @@
   "login": "Login",
   "longPressAction": "Long-Press Action",
   "longPressTheLyricsToEnterFullscreen": "Long press the lyrics to enter fullscreen",
+  "longest": "Longest",
   "longestSession": "Longest Session",
   "longestStreak": "Longest Streak",
   "lossless": "Lossless",
@@ -1456,6 +1496,8 @@
   "membershipSince": "Since {date}",
   "membershipUnknown": "Unknown Membership",
   "membershipYouNeedMembershipOfToAddMultipleAccounts": "You need membership of {name1} or {name2} to add multiple accounts",
+  "memories": "Memories",
+  "memoryMap": "Memory Map",
   "merge": "Merge",
   "meshGradient": "Mesh gradient",
   "metadataCache": "Metadata Cache",
@@ -1500,6 +1542,7 @@
   "name": "Name",
   "nameContainsBadCharacter": "Name contains bad character",
   "never": "Never",
+  "neverPlayed": "Never played",
   "newDirectory": "New directory",
   "newLabel": "New",
   "newReleases": "New releases",
@@ -1708,6 +1751,7 @@
   "pause": "Pause",
   "pauseFadeDuration": "Pause Fade Duration",
   "pausePlayback": "Pause playback",
+  "peakMonth": "Peak month",
   "per": "Per",
   "percentage": "Percentage",
   "performanceMode": "Performance mode",
@@ -1732,6 +1776,7 @@
   "playbackSetting": "Playback",
   "playbackSettingSubtitle": "Can be accessed directly in the player by long pressing the audio button",
   "playedPercentage": "Played Percentage",
+  "playedTogether": "Played Together",
   "playerBackground": "Player background",
   "playlist": "Playlist",
   "playlistTags": "Playlist tags",
@@ -1915,6 +1960,7 @@
   "shareLogs": "Share Logs",
   "shine": "Shine",
   "shortcuts": "Shortcuts",
+  "shortest": "Shortest",
   "shouldDuck": "Should duck",
   "shouldDuckNote": "Indicates that the volume should be lowered. ex: notification",
   "shouldPause": "Should pause",
@@ -1978,6 +2024,7 @@
   "socials": "Socials",
   "socialsSubtitle": "Join us on our platforms for Updates, Tips, Discussion & Ideas",
   "softEdge": "Soft edge",
+  "someDacs": "some DACs",
   "someWebServersRequireAuthentication": "Some web servers require authentication. Please update credentials to maintain access to your library.",
   "sortBy": "Sort by",
   "soundControl": "Sound Control",
@@ -1991,6 +2038,7 @@
   "sponsorblock": "SponsorBlock",
   "sponsorblockLeaderboard": "SponsorBlock Leaderboard",
   "staggeredAlbumGridView": "Staggered Album Gridview",
+  "standouts": "Standouts",
   "starfield": "Starfield",
   "start": "Start",
   "startServerToLetOtherDevicesConnectToThisDevice": "Start server to let other devices connect to this device",
@@ -2034,6 +2082,7 @@
   "tapAction": "Tap Action",
   "tapToSeek": "Tap to seek",
   "templates": "Templates",
+  "tempoFlow": "Tempo flow",
   "text": "Text",
   "theFollowingChangesWereDetected": "The following changes were detected",
   "themeMode": "Theme Mode",
