@@ -483,6 +483,13 @@
       }
     }
   },
+  "@membershipFreeLimited": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "@membershipSince": {
     "description": "Date the membership started, shown under the membership",
     "placeholders": {
@@ -877,6 +884,8 @@
   "artworkColor": "Artwork color",
   "artworkGestures": "Artwork Gestures",
   "artworks": "Artworks",
+  "askBeforeAddingDuplicates": "Ask before adding duplicates",
+  "askBeforeReplacingQueue": "Ask before replacing the queue",
   "audio": "Audio",
   "audioCache": "Audio Cache",
   "audioConfigs": "Audio Configs",
@@ -1391,6 +1400,7 @@
   "isWithinLast": "is Within Last",
   "issues": "Issues",
   "item": "Item",
+  "join": "Join",
   "jump": "Jump",
   "jumpToDay": "Jump to Day",
   "jumpToFirstTrackAfterQueueFinish": "Jump to first track after finishing queue",
@@ -1429,6 +1439,7 @@
   "lineBounce": "Line bounce",
   "lineSpacing": "Line spacing",
   "link": "Link",
+  "linkLikeButtonWithFavourites": "Link like button with favourites",
   "listOfFolders": "List of Folders",
   "listenerAllRounder": "All-rounder",
   "listenerEarlyBird": "Early bird",
@@ -1473,6 +1484,7 @@
   "manualBackup": "Manual",
   "manualBackupSubtitle": "pick up a specific file",
   "markAsRead": "Mark as read",
+  "markVideosAsWatched": "Mark videos as watched",
   "match": "Match",
   "matchAllTracks": "Match All Tracks",
   "matchAllTracksNote": "this can have an impact on the matching speed, as it will check all tracks in your library",
@@ -1490,6 +1502,7 @@
   "membershipDidntChange": "Membership didn't change",
   "membershipEnjoyNew": "Enjoy your new membership",
   "membershipFreeCoupon": "Free Coupon",
+  "membershipFreeLimited": "Free usage is limited, get a {name} membership or higher for more",
   "membershipManage": "Manage your membership",
   "membershipNoSubscriptionsFoundForUser": "No subscriptions found for this user",
   "membershipSignInToPatreonAccount": "Sign in to your patreon account",
@@ -1681,6 +1694,7 @@
   "partyKick": "Kick",
   "partyKicked": "You were removed from the party",
   "partyLeave": "Leave",
+  "partyLeaveAndJoinConfirm": "Leave the current party and join this one?",
   "partyLeaveSubtitle": "The party continues and another member becomes the host",
   "partyListenOnThisDevice": "Listen on this device",
   "partyListenOnThisDeviceSubtitle": "Turn off to use this device as a remote control",
@@ -1696,6 +1710,7 @@
   "partyNoPublicRooms": "No public rooms at the moment",
   "partyNotFound": "Party not found",
   "partyOpenRoomsOtherDevices": "Parties created on another device are not listed here",
+  "partyPasswordAndApproval": "Password & approval",
   "partyPermAdd": "Add to queue",
   "partyPermChat": "Chat",
   "partyPermControl": "Control playback",
@@ -1715,6 +1730,7 @@
   "partyRoleGuest": "Guest",
   "partyRoomName": "Party name",
   "partyRoomPassword": "Party password",
+  "partyRooms": "Rooms",
   "partyRoomsLimit": "You reached the maximum number of open parties",
   "partySaveAsPlaylist": "Save as playlist",
   "partySavedToPlaylist": "Saved {count} items to \"{name}\"",
@@ -1735,6 +1751,7 @@
   "partySyncPausedLocally": "Paused here, the party is playing",
   "partySyncUnavailable": "Not available on this device",
   "partyTabParty": "Party",
+  "partyThisDevice": "This device",
   "partyTransferHost": "Transfer host",
   "partyTransferHostConfirm": "Make {name} the host of this party?",
   "partyTryAgain": "Try again",
@@ -1970,6 +1987,7 @@
   "showFailedOnly": "Show Failed only",
   "showHideUnknownFields": "Show/hide Unknown Fields",
   "showInSeekbar": "Show in Seekbar",
+  "showLastPlayedInLists": "Show last played in lists",
   "showLess": "Show less",
   "showMixPlaylistsIn": "Show Mixes in",
   "showMore": "Show more",
@@ -2201,6 +2219,7 @@
   "views": "views",
   "vignette": "Vignette",
   "virtualSurround": "Virtual surround",
+  "visualToAudioDelay": "Visual to audio delay",
   "visualizer": "Visualizer",
   "volume": "Volume",
   "volumeKeys": "Volume keys",
