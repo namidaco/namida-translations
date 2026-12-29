@@ -36,9 +36,23 @@
   "@bitPerfectSubtitle": {
     "description": "Subtitle of the bit-perfect option"
   },
+  "@bitPerfectTapToAllow": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
   "@bitPerfectUpTo": {
     "placeholders": {
       "format": {
+        "type": "String"
+      }
+    }
+  },
+  "@bitPerfectVolumeWarning": {
+    "placeholders": {
+      "device": {
         "type": "String"
       }
     }
@@ -123,6 +137,14 @@
     }
   },
   "@countLanguages": {
+    "placeholders": {
+      "count": {
+        "format": "decimalPattern",
+        "type": "int"
+      }
+    }
+  },
+  "@countListens": {
     "placeholders": {
       "count": {
         "format": "decimalPattern",
@@ -436,6 +458,13 @@
   "@lyricsFilesArePrioritized": {
     "placeholders": {
       "setting": {
+        "type": "String"
+      }
+    }
+  },
+  "@membershipFreeLimited": {
+    "placeholders": {
+      "name": {
         "type": "String"
       }
     }
@@ -776,6 +805,7 @@
   "allTime": "За весь час",
   "allowThroughFirewall": "Пропустити через брандмауер",
   "alreadyExists": "Вже існує",
+  "alsoIn": "Також у",
   "always": "Завжди",
   "alwaysAsk": "Завжди питати",
   "alwaysDim": "Завжди затемнювати",
@@ -802,6 +832,8 @@
   "artworkColor": "Колір обкладинки",
   "artworkGestures": "Жести обкладинок",
   "artworks": "Обкладинки",
+  "askBeforeAddingDuplicates": "Запитувати перед додаванням дублікатів",
+  "askBeforeReplacingQueue": "Запитувати перед заміною черги",
   "audio": "Аудіо",
   "audioCache": "Кеш аудіо",
   "audioConfigs": "Налаштування звуку",
@@ -843,8 +875,10 @@
   "bitPerfectActiveOn": "{format} на {device}",
   "bitPerfectNoDevice": "Недоступно для цього виходу, спробуйте прямий доступ через USB",
   "bitPerfectSubtitle": "Відтворює аудіо без обробки",
+  "bitPerfectTapToAllow": "Торкніться, щоб дозволити на {device}",
   "bitPerfectUnsupportedFormat": "Цей трек неможливо відтворити без змін на цьому виході",
   "bitPerfectUpTo": "Побітово точне до {format}",
+  "bitPerfectVolumeWarning": "У режимі «Побітово точне» можуть ігноруватися налаштування гучності на {device}, відтворення відбуватиметься на повній гучності. Зніміть навушники або зменшіть гучність на підсилювачі.",
   "bitrate": "Бітрейт",
   "bits": "біт",
   "blacklist": "Чорний список",
@@ -897,6 +931,7 @@
   "colorWhenExpanded": "Колір, коли розгорнуто",
   "comment": "Коментар",
   "comments": "Коментарі",
+  "compactLayout": "Компактний вигляд",
   "compareBy": "Порівняти за",
   "completedAlbums": "Завершені альбоми",
   "composer": "Композитор",
@@ -937,6 +972,7 @@
   "countFolders": "{count, plural, one{{count} тека} few{{count} теки} other{{count} тек}}",
   "countGenres": "{count, plural, one{{count} жанр} few{{count} жанри} other{{count} жанрів}}",
   "countLanguages": "{count, plural, one{{count} мова} few{{count} мови} other{{count} мов}}",
+  "countListens": "{count, plural, one{{count} прослуховування} few{{count} прослуховування} other{{count} прослуховувань}}",
   "countMonths": "{count, plural, one{{count} місяць} few{{count} місяці} other{{count} місяців}}",
   "countMoods": "{count, plural, one{{count} настрій} few{{count} настрої} other{{count} настроїв}}",
   "countPlaylists": "{count, plural, one{{count} плейлист} few{{count} плейлисти} other{{count} плейлистів}}",
@@ -1067,6 +1103,8 @@
   "effects": "Ефекти",
   "email": "Email",
   "embed": "Вбудувати",
+  "embeddedArtwork": "Вбудована обкладинка",
+  "embeddedLyrics": "Вбудований текст",
   "embeddedLyricsArePrioritized": "Замість файлів із текстами пісень використовуються вбудовані тексти. Для використання вимкніть «{setting}» або вбудуйте такі тексти",
   "emptyNonMeaningfulTagFields": "Є поля з порожніми/незначними значеннями, переконайтеся, що Ви дійсно хочете їх редагувати",
   "emptyValue": "Порожнє значення",
@@ -1272,6 +1310,7 @@
   "importedNPlaylistsSuccessfully": "{number, plural, one{{numberText} плейлист} few{{numberText} плейлисти} other{{numberText} плейлистів}} імпортовано успішно",
   "inTitle": "У назві",
   "includeVideos": "Включити відео",
+  "incompleteAlbums": "Неповні альбоми",
   "indexRefreshRequired": "Виконайте оновлення після зміни цього параметра",
   "indexer": "Індексатор",
   "indexerNote": "Примітка: неповна кількість обкладинок відноситься до дубльованих та незнайдених обкладинок",
@@ -1301,6 +1340,7 @@
   "isWithinLast": "за останні",
   "issues": "Проблеми",
   "item": "Елемент",
+  "join": "Приєднатися",
   "jump": "Перейти",
   "jumpToDay": "Перейти до дня",
   "jumpToFirstTrackAfterQueueFinish": "Перейти до першого треку після завершення черги",
@@ -1326,6 +1366,7 @@
   "left": "Лівий",
   "leftAction": "Провести ліворуч",
   "legacyAuthentication": "Стара система автентифікації",
+  "library": "Бібліотека",
   "libraryReach": "Охоплення бібліотеки",
   "libraryTabs": "Вкладки бібліотеки",
   "libraryTabsReorder": "Можна змінити порядок активних вкладок.",
@@ -1337,7 +1378,13 @@
   "limiter": "Лімітер",
   "lineSpacing": "Міжрядковий інтервал",
   "link": "Посилання",
+  "linkLikeButtonWithFavourites": "Кнопка «Подобається» додає також до обраного",
   "listOfFolders": "Список тек",
+  "listenerAllRounder": "Універсал",
+  "listenerEarlyBird": "Жайворонок",
+  "listenerExplorer": "Дослідник",
+  "listenerLoyal": "Вірний слухач",
+  "listenerNightOwl": "Сова",
   "listeningClock": "Годинник прослуховування",
   "listensCountBoost": "Збільшення кількості прослуховувань",
   "listensPerMonth": "Прослуховувань за місяць",
@@ -1374,6 +1421,7 @@
   "manualBackup": "Ручний",
   "manualBackupSubtitle": "оберіть конкретний файл",
   "markAsRead": "Позначити як прочитане",
+  "markVideosAsWatched": "Позначити відео як переглянуті",
   "match": "Зіставити",
   "matchAllTracks": "Зіставити всі треки",
   "matchAllTracksNote": "Це може вплинути на швидкість зіставлення, оскільки при цьому будуть перевірятись усі треки у Вашій бібліотеці",
@@ -1386,11 +1434,13 @@
   "maximum": "Максимум",
   "mediaStoreIsEnabledThisWillHaveNoEffect": "Увімкнено сховище медіафайлів, тому це налаштування не діятиме",
   "medium": "Помірний",
+  "membership": "Членство",
   "membershipCode": "Код",
   "membershipCodeSentToEmail": "Код надіслано на Вашу електронну пошту",
   "membershipDidntChange": "Участь не змінилася",
   "membershipEnjoyNew": "Вітаємо з новою участю",
   "membershipFreeCoupon": "Безкоштовний купон",
+  "membershipFreeLimited": "Безкоштовне використання обмежене. Щоб отримати більше можливостей, станьте учасником {name} або вище",
   "membershipManage": "Керувати своєю участю",
   "membershipNoSubscriptionsFoundForUser": "Для цього користувача не знайдено підписок",
   "membershipSignInToPatreonAccount": "Увійдіть у свій обліковий запис Patreon",
@@ -1516,7 +1566,7 @@
   "openQueue": "Відкрити чергу",
   "openYoutubeLink": "Відкрити посилання YouTube",
   "operationRequiresAccount": "Для виконання {name} потрібен обліковий запис. Увійдіть, щоб продовжити",
-  "operationRequiresMembership": "Для виконання {operation} необхідна принаймні участь {name}",
+  "operationRequiresMembership": "Для виконання {operation} необхідно бути учасником {name} або вище",
   "or": "або",
   "otherAppsSounds": "Звуки з інших додатків",
   "otherDeviceDidNotAnswerItsFirewallMightBeBlockingNamida": "Інший пристрій не відповів. Можливо, його брандмауер блокує Namida.",
@@ -1577,6 +1627,7 @@
   "partyKick": "Вигнати",
   "partyKicked": "Вас вигнали з вечірки",
   "partyLeave": "Вийти",
+  "partyLeaveAndJoinConfirm": "Покинути поточну вечірку й приєднатися до цієї?",
   "partyLeaveSubtitle": "Вечірка триватиме, організатором стане інший учасник",
   "partyListenOnThisDevice": "Слухати на цьому пристрої",
   "partyListenOnThisDeviceSubtitle": "Вимкніть, щоб використовувати цей пристрій як пульт дистанційного керування",
@@ -1592,6 +1643,7 @@
   "partyNoPublicRooms": "Загальнодоступних кімнат наразі немає",
   "partyNotFound": "Вечірку не знайдено",
   "partyOpenRoomsOtherDevices": "Тут не відображаються вечірки, створені на іншому пристрої",
+  "partyPasswordAndApproval": "Пароль і підтвердження",
   "partyPermAdd": "Додавати в чергу",
   "partyPermChat": "Спілкуватися у чаті",
   "partyPermControl": "Керувати відтворенням",
@@ -1606,11 +1658,12 @@
   "partyRemoteControl": "Дистанційне керування",
   "partyRemoveAdmin": "Вилучити з адміністраторів",
   "partyRemovePassword": "Видалити пароль",
-  "partyRequireApproval": "Для приєднання вимагати схвалення",
+  "partyRequireApproval": "Для приєднання вимагати підтвердження",
   "partyRoleAdmin": "Адміністратор",
   "partyRoleGuest": "Гість",
   "partyRoomName": "Назва вечірки",
   "partyRoomPassword": "Пароль вечірки",
+  "partyRooms": "Кімнати",
   "partyRoomsLimit": "Ви досягли максимальної кількості відкритих вечірок",
   "partySaveAsPlaylist": "Зберегти як плейлист",
   "partySavedToPlaylist": "Збережено {count} елементів у «{name}»",
@@ -1625,12 +1678,13 @@
   "partyStartWithCurrentQueue": "Почати з поточної черги",
   "partyStatusConnected": "З’єднано",
   "partyStatusConnecting": "З’єднання",
-  "partyStatusPendingApproval": "Очікування схвалення організатором",
+  "partyStatusPendingApproval": "Очікування підтвердження організатором",
   "partyStatusReconnecting": "Повторне з’єднання",
   "partySyncCatchingUp": "Синхронізація",
   "partySyncPausedLocally": "Призупинено тут, продовжує грати у вечірці",
   "partySyncUnavailable": "Недоступно на цьому пристрої",
   "partyTabParty": "Вечірка",
+  "partyThisDevice": "Цей пристрій",
   "partyTransferHost": "Передати організатора",
   "partyTransferHostConfirm": "Зробити {name} організатором цієї вечірки?",
   "partyTryAgain": "Повторити спробу",
@@ -1860,6 +1914,7 @@
   "showFailedOnly": "Показувати лише невдалі",
   "showHideUnknownFields": "Показати/приховати невідомі поля",
   "showInSeekbar": "Показувати в смузі перемотки",
+  "showLastPlayedInLists": "Показувати останнє відтворення у списках",
   "showLess": "Показати менше",
   "showMixPlaylistsIn": "Показувати мікси в",
   "showMore": "Показати більше",
@@ -1909,6 +1964,7 @@
   "smartSearch": "Розумний пошук",
   "socials": "Соцмережі",
   "socialsSubtitle": "Приєднуйтеся до обговорень, діліться ідеями, будьте в курсі оновлень та порад",
+  "someDacs": "деякі DAC",
   "someWebServersRequireAuthentication": "Деякі веб-сервери вимагають автентифікації. Оновіть свої облікові дані, щоб зберегти доступ до бібліотеки.",
   "sortBy": "Сортувати за",
   "soundControl": "Керування звуком",
@@ -1963,7 +2019,7 @@
   "tagFields": "Поля для тегів",
   "tags": "Теги",
   "tapAction": "Дія при натисканні",
-  "tapToSeek": "Тапнути для перемотки",
+  "tapToSeek": "Торкніться, щоб перемотати",
   "templates": "Шаблони",
   "text": "Текст",
   "theFollowingChangesWereDetected": "Виявлено такі зміни",
