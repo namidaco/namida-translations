@@ -14,8 +14,14 @@
       }
     }
   },
+  "@alternating": {
+    "description": "Mini lyrics layout with two lines that take turns being the current one"
+  },
   "@androidMixer": {
     "description": "Android's own audio mixer, which mixes all apps and applies system volume and effects"
+  },
+  "@artworkColor": {
+    "description": "Lyrics effect: sung words get a tint of the artwork's color"
   },
   "@bitPerfect": {
     "description": "Audio reaches the output device exactly as stored in the file, without any processing"
@@ -33,12 +39,29 @@
   "@bitPerfectSubtitle": {
     "description": "Subtitle of the bit-perfect option"
   },
+  "@bitPerfectTapToAllow": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
   "@bitPerfectUpTo": {
     "placeholders": {
       "format": {
         "type": "String"
       }
     }
+  },
+  "@bitPerfectVolumeWarning": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "@blurFarLines": {
+    "description": "Lyrics effect: lines far from the current one are blurred"
   },
   "@clearTrackItemMultiple": {
     "placeholders": {
@@ -120,6 +143,14 @@
     }
   },
   "@countLanguages": {
+    "placeholders": {
+      "count": {
+        "format": "decimalPattern",
+        "type": "int"
+      }
+    }
+  },
+  "@countListens": {
     "placeholders": {
       "count": {
         "format": "decimalPattern",
@@ -225,6 +256,12 @@
         "type": "int"
       }
     }
+  },
+  "@currentAndNext": {
+    "description": "Mini lyrics layout that shows the current and the next lyrics line"
+  },
+  "@currentLine": {
+    "description": "Mini lyrics layout that shows only the current lyrics line"
   },
   "@curve": {
     "description": "Shows the equalizer as a frequency response graph"
@@ -428,6 +465,9 @@
   "@limiter": {
     "description": "Equalizer option that softly caps peaks so boosted audio never clips"
   },
+  "@lineBounce": {
+    "description": "Lyrics effect: a line bounces once when it becomes the current one"
+  },
   "@lostMemoriesSubtitle": {
     "placeholders": {
       "number": {
@@ -443,6 +483,21 @@
       }
     }
   },
+  "@membershipFreeLimited": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@membershipSince": {
+    "description": "Date the membership started, shown under the membership",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "@membershipYouNeedMembershipOfToAddMultipleAccounts": {
     "placeholders": {
       "name1": {
@@ -452,6 +507,9 @@
         "type": "String"
       }
     }
+  },
+  "@memories": {
+    "description": "Name of a home mix with the tracks you played in past years around this same date and hour"
   },
   "@minimumOneItemSubtitle": {
     "placeholders": {
@@ -553,6 +611,9 @@
   "@qFactor": {
     "description": "Q factor of an equalizer band: how narrow it is, higher is narrower"
   },
+  "@quickLineFill": {
+    "description": "Lyrics effect: a line without word timing is quickly filled with color when it starts"
+  },
   "@repeatForNTimes": {
     "placeholders": {
       "number": {
@@ -578,6 +639,12 @@
       }
     }
   },
+  "@shine": {
+    "description": "Lyrics effect: a light moves across words that are sung for long"
+  },
+  "@shrinkFarLines": {
+    "description": "Lyrics effect: lines get smaller the further they are from the current one"
+  },
   "@signOutFromName": {
     "placeholders": {
       "name": {
@@ -602,11 +669,23 @@
       }
     }
   },
+  "@simpleLine": {
+    "description": "Lyrics view that shows a single lyrics line"
+  },
   "@sliders": {
     "description": "Shows the equalizer as vertical gain sliders"
   },
   "@slope": {
     "description": "Steepness of a low/high pass filter, in dB per octave"
+  },
+  "@slowLineFill": {
+    "description": "Lyrics effect: a line without word timing is filled with color over most of its duration"
+  },
+  "@smoothSeeking": {
+    "description": "Lyrics effect: the lyrics scroll slower and smoother after jumping far in the song"
+  },
+  "@softEdge": {
+    "description": "Lyrics effect: the edge between the sung and the unsung part of a line is soft"
   },
   "@sourcePerScope": {
     "placeholders": {
@@ -703,6 +782,12 @@
   "@volumeKeys": {
     "description": "The device's physical volume buttons"
   },
+  "@waitingDots": {
+    "description": "Lyrics effect: three dots that fill up until the next line, shown when nobody is singing"
+  },
+  "@wordZoom": {
+    "description": "Lyrics effect: the word being sung gets slightly bigger"
+  },
   "@yearInSongs": {
     "placeholders": {
       "count": {
@@ -765,11 +850,14 @@
   "albumTileCustomization": "Personalización del mosaico de álbumes",
   "albums": "Álbumes",
   "albumsCount": "Número de álbumes",
+  "alignment": "Alineamiento",
   "all": "Todo",
   "allListens": "Todas las reproducciones",
   "allTime": "Todo el tiempo",
   "allowThroughFirewall": "Permitir en el firewall",
   "alreadyExists": "Ya existe",
+  "alsoIn": "También en",
+  "alternating": "Alternando",
   "always": "Siempre",
   "alwaysAsk": "Preguntar siempre",
   "alwaysDim": "Siempre oscurecido",
@@ -793,8 +881,11 @@
   "artists": "Artistas",
   "artistsMap": "Mapa de artistas",
   "artwork": "Carátula",
+  "artworkColor": "Color basado en carátula",
   "artworkGestures": "Gestos en la carátula",
   "artworks": "Carátulas",
+  "askBeforeAddingDuplicates": "Confirmar antes de añadir duplicados",
+  "askBeforeReplacingQueue": "Confirmar antes de remplazar la cola",
   "audio": "Audio",
   "audioCache": "Caché de audio",
   "audioConfigs": "Ajustes de sonido",
@@ -819,6 +910,7 @@
   "automaticBackupSubtitle": "Restaura automáticamente la última copia de seguridad guardada en la carpeta de copias de seguridad",
   "availableDevices": "Dispositivos disponibles",
   "average": "Promedio",
+  "back": "Atrás",
   "backgroundEffect": "Efecto de fondo",
   "backupAndRestore": "Copia de seguridad y restauración",
   "backupAndRestoreSubtitle": "Copias de seguridad de la base de datos y ajustes",
@@ -835,23 +927,30 @@
   "bitPerfectActiveOn": "{format} en {device}",
   "bitPerfectNoDevice": "Incompatible con esta salida, prueba con conexión directa USB",
   "bitPerfectSubtitle": "Reproduce el audio sin modificaciones",
+  "bitPerfectTapToAllow": "Pulsar para permitir {device}",
   "bitPerfectUnsupportedFormat": "Esta salida no puede reproducir la pista sin modificar",
   "bitPerfectUpTo": "Bit-perfect hasta {format}",
+  "bitPerfectVolumeWarning": "Bit-perfect puede reproducir al máximo de volumen, ignorando la configuración en {device} . Quítate los auriculares o redúcelo en tu amplificador antes de confirmar.",
   "bitrate": "Tasa de bits",
   "bits": "Bits",
   "blacklist": "Lista negra",
   "block": "Bloquear",
   "blockedDevices": "Dispositivos bloqueados",
   "blur": "Difuminado",
+  "blurFarLines": "Difuminar los extremos",
   "bokeh": "Desenfoque",
   "bookmarks": "Marcadores",
+  "border": "Borde",
   "borderRadiusMultiplier": "Escala del radio del borde",
   "bugReport": "Informe de errores",
   "busiestDay": "Día de mayor actividad",
   "cache": "Caché",
   "calculation": "Cálculo",
+  "calendar": "Calendario",
+  "calm": "Tranquilo",
   "cancel": "Cancelar",
   "canceled": "Cancelado",
+  "center": "Centrar",
   "changed": "Cambiado",
   "changelog": "Registro de cambios",
   "changelogSubtitle": "Consulta las novedades y correcciones de Namida",
@@ -889,6 +988,7 @@
   "colorWhenExpanded": "Color al expandirse",
   "comment": "Comentario",
   "comments": "Comentarios",
+  "compactLayout": "Diseño compacto",
   "compareBy": "Comparar por",
   "completedAlbums": "Álbumes completados",
   "composer": "Compositor",
@@ -912,6 +1012,7 @@
   "copiedArtwork": "Carátula copiada",
   "copiedToClipboard": "Copiado al portapapeles",
   "copy": "Copiar",
+  "cornerRadius": "Radio de esquina",
   "corruptedFile": "Error procesando el archivo, puede que esté dañado",
   "couldNotConnectToName": "Error conectando a {name}",
   "couldntOpen": "No se pudo abrir :(",
@@ -928,6 +1029,7 @@
   "countFolders": "{count, plural, one{{count} carpeta} other{{count} carpetas}}",
   "countGenres": "{count, plural, one{{count} género} other{{count} géneros}}",
   "countLanguages": "{count, plural, one{{count} idioma} other{{count} idiomas}}",
+  "countListens": "{count, plural, one{{count} reproducción} other{{count} reproducciones}}",
   "countMonths": "{count, plural, one{{count} mes} other{{count} meses}}",
   "countMoods": "{count, plural, one{{count} estado de ánimo} other{{count} estados de ánimo}}",
   "countPlaylists": "{count, plural, one{{count} lista de reproducción} other{{count} listas de reproducción}}",
@@ -953,6 +1055,8 @@
   "crossfadeTriggerSeconds": "{seconds, plural, one{Activar automáticamente el fundido cruzado entre pistas en el último {seconds} segundo} other{Activar automáticamente el fundido cruzado entre pistas en los últimos {seconds} segundos}}",
   "crossfadeTriggerSecondsDisabled": "Desactivar fundido cruzado automático",
   "crossfeed": "Mezcla de canales",
+  "currentAndNext": "Actual + siguiente",
+  "currentLine": "Línea actual",
   "curve": "Curva",
   "custom": "Personalizado",
   "customizations": "Personalizaciones",
@@ -1000,6 +1104,7 @@
   "disableSearchCleanup": "Desactivar la limpieza de búsqueda",
   "discNumber": "Número del disco",
   "discNumberTotal": "Discos totales",
+  "discSubtitle": "Subtítulo de disco",
   "discard": "Descartar",
   "discardChanges": "¿Descartar los cambios?",
   "disconnect": "Desconectar",
@@ -1054,8 +1159,11 @@
   "edit": "Editar",
   "editArtwork": "Editar carátula",
   "editTags": "Editar etiquetas",
+  "effects": "Efectos",
   "email": "Correo electrónico",
   "embed": "Integrar",
+  "embeddedArtwork": "Carátula integrada",
+  "embeddedLyrics": "Letras integradas",
   "embeddedLyricsArePrioritized": "Se usan las letras integradas en lugar de los archivos de letras. Desactiva \"{setting}\" o integra estas letras para usarlas",
   "emptyNonMeaningfulTagFields": "Hay campos con valores vacíos o sin sentido, asegúrate de que realmente quieres editarlos",
   "emptyValue": "Valor vacío",
@@ -1112,6 +1220,7 @@
   "exit": "Salir",
   "exitAppSubtitle": "Pulsa otra vez para salir",
   "expandedMiniplayer": "Minirreproductor expandido",
+  "expandedView": "Vista expandida",
   "explicit": "Explícita",
   "explore": "Explorar",
   "export": "Exportar",
@@ -1176,6 +1285,7 @@
   "folderPath": "Ruta de la carpeta",
   "folders": "Carpetas",
   "fontScale": "Escala de la fuente",
+  "fontWeight": "Grosor de la fuente",
   "forYou": "Recomendado",
   "forceMiniplayerFollowTrackColors": "Aplicar el color de la pista al minirreproductor",
   "forceSquaredAlbumThumbnail": "Forzar miniatura cuadrada del álbum",
@@ -1184,7 +1294,10 @@
   "forceStopColorPaletteGeneration": "¿Detener la extracción de paletas de colores? Puedes reanudarla más tarde",
   "forceUseGlobalConfig": "Forzar configuración global",
   "forcedOffBy": "Las opciones en gris están desactivadas por {mode}",
+  "forgotten": "Olvidados",
+  "forgottenAlbums": "Álbumes olvidados",
   "format": "Formato",
+  "forward": "Adelante",
   "frequency": "Frecuencia",
   "fromClipboard": "Desde el portapapeles",
   "fullscreen": "Pantalla completa",
@@ -1218,6 +1331,7 @@
   "hashtag": "Hashtag",
   "heightOfAlbumTile": "Altura del mosaico del álbum",
   "heightOfTrackTile": "Altura del mosaico de la pista",
+  "hidePlaybackControls": "Ocultar controles de reproducción",
   "hideSkipButtonAfter": "Ocultar botón de omitir después de",
   "highMatches": "Coincidencia máxima",
   "highPerformance": "Alto rendimiento",
@@ -1225,6 +1339,7 @@
   "history": "Historial",
   "historyImportHtmlUnreadable": "Error al leer el HTML exportado, inténtalo de nuevo exportando el historial en formato JSON",
   "historyImportMissingEntriesNote": "Estas entradas no pudieron ser encontradas en la biblioteca, si crees que existen, por favor, considera añadirlas manualmente",
+  "historyImportUnreadable": "No se pudo recuperar ninguna reproducción, el formato de archivo podría ser incompatible",
   "historyListensReplaceWarning": "{listensCount, plural, one{{listensCount} reproducción de {oldTrackInfo} se sustituirá por {newTrackInfo}, ¿confirmar?} other{{listensCount} reproducciones de {oldTrackInfo} se sustituirán por {newTrackInfo}, ¿confirmar?}}",
   "home": "Inicio",
   "homeScreenWidget": "Widget de la pantalla de inicio",
@@ -1257,6 +1372,7 @@
   "importedNPlaylistsSuccessfully": "{number, plural, one{{numberText} lista de reproducción importada correctamente} other{{numberText} listas de reproducción importadas correctamente}}",
   "inTitle": "Por título",
   "includeVideos": "Incluir vídeos",
+  "incompleteAlbums": "Álbumes incompletos",
   "indexRefreshRequired": "No olvides actualizar la biblioteca tras el cambio",
   "indexer": "Indexador",
   "indexerNote": "Nota: el número de carátulas incompletas indica tanto carátulas duplicadas como no encontradas",
@@ -1286,9 +1402,11 @@
   "isWithinLast": "en los últimos",
   "issues": "Problemas",
   "item": "Elemento",
+  "join": "Unirse",
   "jump": "Saltar",
   "jumpToDay": "Saltar al día",
   "jumpToFirstTrackAfterQueueFinish": "Saltar a la primera pista al terminar la cola",
+  "karaoke": "Karaoke",
   "keepCachedVersions": "Mantener versiones en caché",
   "keepCurrentOrder": "Conservar el orden actual",
   "keepFileDates": "Mantener fechas del archivo",
@@ -1310,6 +1428,7 @@
   "left": "Izquierda",
   "leftAction": "Acción al deslizar a la izquierda",
   "legacyAuthentication": "Autenticación heredada",
+  "library": "Biblioteca",
   "libraryReach": "Alcance de la biblioteca",
   "libraryTabs": "Pestañas de la biblioteca",
   "libraryTabsReorder": "Puedes reordenar las pestañas activas.",
@@ -1319,8 +1438,17 @@
   "liked": "Me gustan",
   "limit": "Límite",
   "limiter": "Limitador",
+  "lineBounce": "Rebote de línea",
+  "lineSpacing": "Espaciado entre líneas",
   "link": "Enlace",
+  "linkLikeButtonWithFavourites": "Asociar el botón «Me gusta» con favoritos",
+  "list": "Lista",
   "listOfFolders": "Lista de carpetas",
+  "listenerAllRounder": "Polivalente",
+  "listenerEarlyBird": "Reserva anticipada",
+  "listenerExplorer": "Explorador",
+  "listenerLoyal": "Fiel seguidor",
+  "listenerNightOwl": "Buho nocturno",
   "listeningClock": "Reloj de escucha",
   "listensCountBoost": "Priorizar según número de reproducciones",
   "listensPerMonth": "Reproducciones mensuales",
@@ -1328,9 +1456,11 @@
   "loadingFile": "Cargando archivo",
   "local": "Local",
   "localVideoMatching": "Buscar vídeos locales",
+  "lockMiniLyricsWindow": "Bloquear ventana",
   "login": "Inicio de sesión",
   "longPressAction": "Acción al mantener presionado",
   "longPressTheLyricsToEnterFullscreen": "Mantén pulsada la letra para pasar a pantalla completa",
+  "longest": "La más larga",
   "longestSession": "Sesión más extensa",
   "longestStreak": "Racha más larga",
   "lossless": "Sin pérdidas",
@@ -1357,6 +1487,7 @@
   "manualBackup": "Manual",
   "manualBackupSubtitle": "Selecciona un archivo específico",
   "markAsRead": "Marcar como leído",
+  "markVideosAsWatched": "Marcar vídeos como vistos",
   "match": "Coincidencia",
   "matchAllTracks": "Encontrar todas las pistas",
   "matchAllTracksNote": "Esto puede afectar a la velocidad de búsqueda de coincidencias, ya que revisará todas las pistas de tu biblioteca",
@@ -1369,16 +1500,21 @@
   "maximum": "Máximo",
   "mediaStoreIsEnabledThisWillHaveNoEffect": "El almacenamiento multimedia está activado, esto no tendrá efecto",
   "medium": "Medio",
+  "membership": "Suscripción",
   "membershipCode": "Código",
   "membershipCodeSentToEmail": "Código enviado a tu correo",
   "membershipDidntChange": "La suscripción no cambió",
   "membershipEnjoyNew": "Disfruta de tu nueva suscripción",
   "membershipFreeCoupon": "Cupón gratis",
+  "membershipFreeLimited": "El uso gratuito está limitado, obtén una suscripción {name} o superior para continuar",
   "membershipManage": "Administra tu suscripción",
   "membershipNoSubscriptionsFoundForUser": "No se encontraron suscripciones para este usuario",
   "membershipSignInToPatreonAccount": "Inicia sesión en tu cuenta de Patreon",
+  "membershipSince": "Desde {date}",
   "membershipUnknown": "Suscripción desconocida",
   "membershipYouNeedMembershipOfToAddMultipleAccounts": "Necesitas una suscripción «{name1}» o «{name2}» para añadir varias cuentas",
+  "memories": "Recuerdos",
+  "memoryMap": "Mapa de recuerdos",
   "merge": "Combinar",
   "meshGradient": "Malla de degradado",
   "metadataCache": "Caché de metadatos",
@@ -1423,6 +1559,7 @@
   "name": "Nombre",
   "nameContainsBadCharacter": "El nombre contiene caracteres incorrectos",
   "never": "Nunca",
+  "neverPlayed": "Nunca reproducido",
   "newDirectory": "Nueva carpeta",
   "newLabel": "Nuevo",
   "newReleases": "Nuevas publicaciones",
@@ -1453,6 +1590,7 @@
   "noMoodsAvailable": "Sin estados de ánimo disponibles",
   "noNetworkAvailableToFetchData": "Sin red disponible para descargar datos",
   "noResults": "Sin resultados",
+  "noSyncedLyrics": "Sin letras sincronizadas",
   "noTracksFound": "No se encontraron pistas",
   "noTracksFoundBetweenDates": "Este intervalo de tiempo no contiene ninguna pista.",
   "noTracksFoundInDirectory": "No se encontraron pistas en esta carpeta",
@@ -1460,6 +1598,7 @@
   "nonActive": "Inactivo",
   "nonFavourites": "No favoritos",
   "none": "Ninguno",
+  "normalView": "Vista normal",
   "normalizeAudio": "Normalizar audio",
   "normalizeAudioSubtitle": "Normaliza el volumen leyendo la etiqueta de ganancia de reproducción o la información proporcionada por YouTube",
   "notAvailableForYourDevice": "No disponible para tu dispositivo",
@@ -1489,6 +1628,7 @@
   "onSwiping": "Al deslizar",
   "onVolumeZero": "Al poner el volumen a 0",
   "ongoing": "En curso",
+  "opacity": "Opacidad",
   "open": "Abrir",
   "openApp": "Abrir aplicación",
   "openInFileExplorer": "Abrir en explorador de archivos",
@@ -1497,7 +1637,7 @@
   "openQueue": "Abrir cola",
   "openYoutubeLink": "Abrir enlace de YouTube",
   "operationRequiresAccount": "La operación {name} requiere una cuenta. Inicia sesión para continuar",
-  "operationRequiresMembership": "La operación {operation} requiere al menos la suscripción «{name}»",
+  "operationRequiresMembership": "{operation} requiere al menos la suscripción «{name}»",
   "or": "o",
   "otherAppsSounds": "Sonido de otras aplicaciones",
   "otherDeviceDidNotAnswerItsFirewallMightBeBlockingNamida": "Sin respuesta del otro dispositivo, su firewall podría estar bloqueando a Namida.",
@@ -1558,6 +1698,7 @@
   "partyKick": "Expulsar",
   "partyKicked": "Te echaron de la fiesta",
   "partyLeave": "Abandonar",
+  "partyLeaveAndJoinConfirm": "¿Salir de la fiesta actual y unirse a esta?",
   "partyLeaveSubtitle": "La fiesta continúa y otro miembro pasa a ser el anfitrión",
   "partyListenOnThisDevice": "Escuchar en este dispositivo",
   "partyListenOnThisDeviceSubtitle": "Desactívalo para usar este dispositivo como control remoto",
@@ -1573,6 +1714,7 @@
   "partyNoPublicRooms": "Sin salas públicas por el momento",
   "partyNotFound": "Fiesta no encontrada",
   "partyOpenRoomsOtherDevices": "No se muestran las fiestas de otros dispositivos",
+  "partyPasswordAndApproval": "Contraseña y autorización",
   "partyPermAdd": "Añadir a la cola",
   "partyPermChat": "Chat",
   "partyPermControl": "Controlar la reproducción",
@@ -1592,6 +1734,7 @@
   "partyRoleGuest": "Invitado",
   "partyRoomName": "Nombre de la fiesta",
   "partyRoomPassword": "Contraseña de la fiesta",
+  "partyRooms": "Salas",
   "partyRoomsLimit": "Has alcanzado el máximo de fiestas abiertas",
   "partySaveAsPlaylist": "Guardar como lista de reproducción",
   "partySavedToPlaylist": "Se guardaron {count} elementos en \"{name}\"",
@@ -1612,6 +1755,7 @@
   "partySyncPausedLocally": "Pausado aquí, la fiesta continúa",
   "partySyncUnavailable": "Incompatible con este dispositivo",
   "partyTabParty": "Fiesta",
+  "partyThisDevice": "Este dispositivo",
   "partyTransferHost": "Transferir el rol de anfitrión",
   "partyTransferHostConfirm": "¿Asignar a {name} como anfitrión de esta fiesta?",
   "partyTryAgain": "Reintentar",
@@ -1628,6 +1772,7 @@
   "pause": "Pausa",
   "pauseFadeDuration": "Duración del fundido al pausar",
   "pausePlayback": "Pausar la reproducción",
+  "peakMonth": "Mes de mayor actividad",
   "per": "Por",
   "percentage": "Porcentaje",
   "performanceMode": "Modo rendimiento",
@@ -1652,6 +1797,7 @@
   "playbackSetting": "Reproducción",
   "playbackSettingSubtitle": "Disponible directamente en el reproductor manteniendo presionado el botón de audio",
   "playedPercentage": "Porcentaje reproducido",
+  "playedTogether": "Reproducido a la vez",
   "playerBackground": "Fondo del reproductor",
   "playlist": "Lista de reproducción",
   "playlistTags": "Etiquetas de la lista de reproducción",
@@ -1672,6 +1818,7 @@
   "presets": "Preconfiguración",
   "preventDuplicatedTracks": "Evitar pistas duplicadas",
   "preventDuplicatedTracksSubtitle": "Omitir copias con el mismo título, artista y duración",
+  "preventDuplicatesInPlaylists": "Evitar duplicados en listas de reproducción",
   "preview": "Vista previa",
   "previous": "Anterior",
   "previousButtonReplays": "El botón anterior repite la pista",
@@ -1687,6 +1834,7 @@
   "question": "Consulta",
   "queue": "Cola",
   "queues": "Colas",
+  "quickLineFill": "Relleno rápido de línea",
   "rain": "Lluvia",
   "ramadan": "Ramadán",
   "random": "Aleatorio",
@@ -1707,6 +1855,7 @@
   "recentQueues": "Colas recientes",
   "recentSearches": "Búsquedas recientes",
   "recentlyAdded": "Añadido recientemente",
+  "recentlyAddedAlbums": "Álbumes añadidos recientemente",
   "reconnect": "Reconectar",
   "recordLabel": "Sello discográfico",
   "rediscoveries": "Redescubrimientos",
@@ -1787,6 +1936,7 @@
   "savedIn": "Guardado en",
   "saving": "Guardando",
   "scaleMultiplier": "Multiplicador de escala",
+  "scrolling": "Desplazamiento",
   "search": "Buscar",
   "searchYoutube": "Buscar en YouTube",
   "seasonalEffectsSubtitle": "Adaptar a la estación del año",
@@ -1826,9 +1976,12 @@
   "setYoutubeLink": "Establecer enlace de YouTube",
   "settings": "Ajustes",
   "setupFirstStartup": "Configuración del primer inicio",
+  "shadow": "Sombreado",
   "share": "Compartir",
   "shareLogs": "Compartir registros",
+  "shine": "Resaltado",
   "shortcuts": "Atajos",
+  "shortest": "La más corta",
   "shouldDuck": "Debería bajar el volumen",
   "shouldDuckNote": "Indica que se debe bajar el volumen. Ej.: notificación",
   "shouldPause": "Debería pausar",
@@ -1838,6 +1991,7 @@
   "showFailedOnly": "Mostrar solo fallidas",
   "showHideUnknownFields": "Mostrar/ocultar campos desconocidos",
   "showInSeekbar": "Mostrar en la barra de progreso",
+  "showLastPlayedInLists": "Mostrar últimas reproducciones en listas",
   "showLess": "Mostrar menos",
   "showMixPlaylistsIn": "Mostrar mixes en",
   "showMore": "Mostrar más",
@@ -1845,6 +1999,7 @@
   "showSkipButton": "Mostrar botón de omitir",
   "showVideoEndcards": "Mostrar las tarjetas finales del vídeo",
   "showWebm": "Mostrar webm",
+  "shrinkFarLines": "Empequeñecer los extremos",
   "shuffle": "Mezclar",
   "shuffleAll": "Mezclar todo",
   "shuffleNext": "Mezclar a continuación",
@@ -1864,6 +2019,7 @@
   "similarDiscoverDateSubtitle": "Genera pistas que descubriste al mismo tiempo que {currentTrack}",
   "similarTimeRange": "Intervalo de tiempo similar",
   "similarTimeRangeSubtitle": "Genera pistas que escuchaste por la misma época que {currentTrack}",
+  "simpleLine": "Línea simple",
   "simpleLyricsLine": "Letras en una sola línea",
   "simpleLyricsLineSubtitle": "Muestra la letra actual bajo la carátula",
   "single": "Sencillo",
@@ -1881,12 +2037,16 @@
   "sleepTimer": "Temporizador de apagado",
   "sliders": "Controles deslizantes",
   "slope": "Pendiente",
+  "slowLineFill": "Relleno lento de línea",
   "smart": "Inteligente",
   "smartPlaylist": "Lista de reproducción inteligente",
   "smartPlaylists": "Listas de reproducción inteligentes",
   "smartSearch": "Búsqueda inteligente",
+  "smoothSeeking": "Desplazamiento fluido",
   "socials": "Redes sociales",
   "socialsSubtitle": "Únete a nuestras plataformas para estar al día de las novedades, consejos, debates e ideas",
+  "softEdge": "Borde difuminado",
+  "someDacs": "algunos DACs",
   "someWebServersRequireAuthentication": "Algunos servidores web requieren autenticación. Por favor, actualiza tus credenciales para mantener el acceso a tu biblioteca.",
   "sortBy": "Ordenar por",
   "soundControl": "Control de sonido",
@@ -1900,6 +2060,7 @@
   "sponsorblock": "SponsorBlock",
   "sponsorblockLeaderboard": "Clasificación de SponsorBlock",
   "staggeredAlbumGridView": "Vista de álbumes en cascada",
+  "standouts": "Destacados",
   "starfield": "Campo de estrellas",
   "start": "Iniciar",
   "startServerToLetOtherDevicesConnectToThisDevice": "Inicia el servidor para que otros dispositivos puedan conectarse a este dispositivo",
@@ -1923,6 +2084,7 @@
   "subscriptions": "Suscripciones",
   "subtitles": "Subtítulos",
   "succeeded": "Exitoso",
+  "successive": "Sucesivo",
   "suggestionSubtitle": "¿Tienes un problema o una sugerencia? Abre una incidencia en {site}",
   "sum": "Suma",
   "support": "Soporte",
@@ -1942,6 +2104,7 @@
   "tapAction": "Acción al pulsar",
   "tapToSeek": "Pulsa para avanzar o retroceder",
   "templates": "Plantillas",
+  "tempoFlow": "Flujo de tempo",
   "text": "Texto",
   "theFollowingChangesWereDetected": "Se detectaron los siguientes cambios",
   "themeMode": "Tema",
@@ -2060,9 +2223,11 @@
   "views": "visualizaciones",
   "vignette": "Viñeta",
   "virtualSurround": "Sonido envolvente virtual",
+  "visualToAudioDelay": "Retraso ente audio y vídeo",
   "visualizer": "Visualizador",
   "volume": "Volumen",
   "volumeKeys": "Teclas de volumen",
+  "waitingDots": "Puntos suspensivos en silencios",
   "waitingForTheOtherDeviceToAccept": "Esperando a que el otro dispositivo acepte",
   "wallpaper": "Fondo de pantalla",
   "warning": "Advertencia",
@@ -2076,6 +2241,7 @@
   "wiredDevice": "Dispositivo por cable",
   "wirelessDevice": "Dispositivo inalámbrico",
   "wordByWord": "Palabra por palabra",
+  "wordZoom": "Zoom en palabras",
   "year": "Año",
   "yearInSongs": "{count, plural, one{Año de escucha: {count} canción} other{Año de escucha: {count} canciones}}",
   "years": "Años",
